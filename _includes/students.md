@@ -25,7 +25,12 @@
     <h4>Undergraduates</h4>
     <ul class="student-list">
       <li><strong>Lin Zhao</strong> (since Mar. 2025): Embodied UAV, Visual-Language Navigation</li>
-      <li><strong>Qing Liu</strong> (since Aug. 2025): Medical Image Analysis</li>
+      <li><strong>Qing Liu</strong> (since Aug. 2025): Active Learning, Medical Image Analysis</li>
+      <li><strong>Yandi Fan</strong> (since Mar. 2026): Visual-Language Models, Active Learning</li>
+      <li><strong>Yuteng Hua</strong> (since Mar. 2026): Multimodal Learning, Continual Learning</li>
+      <li><strong>Yang Gu</strong> (since Mar. 2026): UAV Visual-Language Navigation, Federated Learning</li>
+      <li><strong>Zhaoxiang Song</strong> (since Apr. 2026): Human-Machine Conversation</li>
+      <li><strong>Changchang Guo</strong> (since May 2026): UAV Visual-Language Navigation, Federated Learning</li>
     </ul>
   </div>
 </div>

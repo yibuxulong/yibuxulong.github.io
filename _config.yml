@@ -2,13 +2,14 @@
 title: Xiangxian Li 李象贤
 position: Postdoctoral Researcher
 affiliation: Shandong University
+affiliation_link: https://www.sdu.edu.cn/
 email: xiangxianli@sdu.edu.cn
 
 # Search Engine Optimization (SEO)
 # The following information is used to improve the website traffic from search engines, e.g., Google.
-keywords: minimal light
-description: This is the academic mainpage of xiangxian li (李象贤).
-canonical: https://minimal-light-theme.yliu.me/
+keywords: Xiangxian Li, 李象贤, multimodal learning, human-computer interaction, robust representation, Shandong University
+description: Academic homepage of Xiangxian Li (李象贤), postdoctoral researcher at Shandong University.
+canonical: https://yibuxulong.github.io/
 
 # Links 
 # If you don't need one of them, you may delete the corresponding line.
@@ -38,8 +39,8 @@ auto_dark_mode: true
 font: "Serif" # or "Sans Serif"
 
 # Google Analytics ID
-# Please remove this if you don't use Google Analytics
-google_analytics: UA-111540567-4
+# The previous ID belonged to the Minimal Light theme. Add your own if you use Analytics.
+# google_analytics: G-XXXXXXXXXX
 
 # Use this project as a remote theme for GitHub Pages
 # See the guide here: https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/adding-a-theme-to-your-github-pages-site-using-jekyll

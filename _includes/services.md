@@ -5,7 +5,7 @@
     <h4>Conference Reviewers</h4>
     <ul class="service-list">
       <li><a href="http://cvpr2023.thecvf.com/"><autocolor>IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR) 2023, 2025</autocolor></a></li>
-      <li><a href="https://eccv2024.ecva.net/"><autocolor>European Conference on Computer Vision (ECCV) 2026</autocolor></a></li>
+      <li><a href="https://eccv.ecva.net/Conferences/2026"><autocolor>European Conference on Computer Vision (ECCV) 2026</autocolor></a></li>
       <li><a href="https://www.acmmm2023.org/"><autocolor>ACM Multimedia (MM) 2023, 2025, 2026</autocolor></a></li>
       <li><a href="https://aaai.org/"><autocolor>Annual AAAI Conference on Artificial Intelligence (AAAI) 2024, 2025, 2026</autocolor></a></li>
     </ul>

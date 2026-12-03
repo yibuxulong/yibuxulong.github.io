@@ -1,7 +1,15 @@
 main:
 # Edit `themes:` to control filtering, and `theme_position:` to move the paper tags to `top` when needed.
+  - title: "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework"
+    authors: Lin Zhao, <strong>Xiangxian Li</strong>*, Yang Gu, Anran Lu, Yawen Zheng, Haiyan Li, Juan Liu, Yulong Bian, Di Huang (*Corresponding author)
+    conference_short: AAAI
+    conference: Proceedings of the AAAI Conference on Artificial Intelligence, 2027.
+    image: ./publication/aaai2027_active_uav_vln/featured.jpg
+    themes: [multimodal, hci]
+    summary: Introduces the AirInspect benchmark and the ActUAV framework so a UAV does not stop at merely arriving, but keeps adjusting its view until it can gather the evidence the instruction asks for.
+
   - title: "Child-Oriented AIGC Video Risk Reviewing: A Benchmark and Knowledge-Supported Iterative Reasoning Framework"
-    authors: Lewen Mi, Manyi Li, Yuling Sun, Yufan Zhang, Yuxin Shi, Yulong Bian, <strong>Xiangxian Li</strong>, Juan Liu
+    authors: Lewen Mi, Manyi Li, Yuling Sun, Yufan Zhang, Yuxin Shi, Yulong Bian, <strong>Xiangxian Li</strong>*, Juan Liu* (*Corresponding authors)
     conference_short: ACM MM
     conference: ACM International Conference on Multimedia, 2026
     image: ./publication/mm2026_child_video_review/featured.png
@@ -32,7 +40,7 @@ main:
     summary: Shows that a shorter dialogue can still capture enough behavioral signal for personality assessment, without making the conversation drag on.
 
   - title: "MAGNeT: Multimodal Adaptive Gaussian Networks for Intent Inference in Moving Target Selection across Complex Scenario"
-    authors: <strong>Xiangxian Li</strong>, Yawen Zheng*, Baiqiao Zhang, Yijia Ma, XianhuiCao, Juan Liu, Yulong Bian, Jin Huang, Chenglei Yang
+    authors: <strong>Xiangxian Li</strong>, Yawen Zheng*, Baiqiao Zhang, Yijia Ma, Xianhui Cao, Juan Liu, Yulong Bian, Jin Huang, Chenglei Yang
     conference_short: ACM MM
     conference: ACM International Conference on Multimedia, 2025
     image: ./publication/mm2025_magnet/featured.png
