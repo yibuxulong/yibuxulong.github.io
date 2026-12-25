@@ -1,0 +1,6 @@
+@article{zhao2026bridging,
+  title={Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework},
+  author={Zhao, Lin and Li, Xiangxian and Gu, Yang and Lu, Anran and Zheng, Yawen and Li, Haiyan and Liu, Juan and Bian, Yulong and Huang, Di},
+  journal={arXiv preprint arXiv:2612.22279},
+  year={2026}
+}
